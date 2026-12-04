@@ -90,3 +90,46 @@ td {
 th {
     background-color: #ffffff;
 }
+
+
+
+/* Remove the box around the whole block */
+.md-typeset details.loot,
+.md-typeset details.loot:focus-within {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+.md-typeset details.loot table:not([class]) {
+    font-size: 16px;
+}
+
+/* Plain header line */
+.md-typeset details.loot>summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Remove the pencil icon and the chevron on the right */
+.md-typeset details.loot>summary::before,
+.md-typeset details.loot>summary::after {
+    display: none;
+}
+
+/* Your own arrow, rotating when open */
+.md-typeset details.loot>summary .arrow {
+    transition: transform 0.3s;
+}
+
+.md-typeset details.loot[open]>summary .arrow {
+    transform: rotate(90deg);
+}
