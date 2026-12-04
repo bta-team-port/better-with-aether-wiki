@@ -17,9 +17,14 @@ This wiki does not seek to replace others Aether wikis but to be a complementary
 - No release
 
 ## Changelog:
-- Added About, Contribution and Main page
-- Added the skeleton structure of the wiki
-- Added side for damage types and effects
+- Added About, Contribution and Main page.
+- Added the skeleton structure of the wiki.
+- Added pages for damage types and effects.
+- Added pages for aether machines, dungeon blocks and illegal blocks.
+- Added pages for mimic, mobs, and capes.
+- Added page for gloves.
+- Added page for the introduction.
+- Adjusted the structure
   
 ## Thanks
 All thanks go out to the people that have contributed to this Wiki and kept it up2date. This would not be possible without you: 
