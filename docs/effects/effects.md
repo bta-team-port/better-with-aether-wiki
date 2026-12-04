@@ -9,7 +9,7 @@ Both Poison and Remedy additionally alter the appearance of the player’s healt
   <figure style="float: left; margin: 0 20px 0 0; text-align: center;">
     <img src="../../assets/images/poisoned.png" alt="Mob affected my poison" style="display: block; max-width: 300px;">
     <figcaption style="font-style: italic; color: #555; font-size: 0.9em; margin: 5px;">
-      Poison particles spawning of an affected <a href="../../entities/mob">phow</a>.
+      Poison particles spawning of an affected <a href="../../entities/mobs#phyg-phow-and-moa">phow</a>.
     </figcaption>
   </figure>
     <p style="margin-top: -5px;">
@@ -77,7 +77,6 @@ Both Poison and Remedy additionally alter the appearance of the player’s healt
     </p>
 </div>
 
-
 ## Invisibility
 Invisibility turn the player nearly invisible to others.
 While invisible, player will need to be very close for mobs to notice them.
@@ -100,7 +99,6 @@ This effect can currently only be applied by the  <a href="../../items/accessori
     </figcaption>
   </figure>
 </div>
-
 
 ## Swetty
 Just like Invisibility, Swetty can only be applied by the Swet cape.

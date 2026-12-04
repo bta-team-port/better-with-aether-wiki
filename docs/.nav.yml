@@ -1,6 +1,7 @@
 nav:
   - index.md
   - contribution.md
+  - "Overview": intro.md
   - blocks
   - items
   - entities
