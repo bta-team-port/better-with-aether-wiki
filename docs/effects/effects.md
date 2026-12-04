@@ -82,14 +82,14 @@ Invisibility turn the player nearly invisible to others.
 While invisible, player will need to be very close for mobs to notice them.
 Mobs will stop chasing invisible player once the player is more than 8 blocks away.
 Only the player remains invisible, the players armor and holding item becomes translucent instead.
-Importantly most [Dungeon Denizens](../entities/mobs.md#dungeons-denizens) have true sight can will be able to see and attack invisible player.
+Importantly most [Dungeon Denizens](../entities/mobs.md#dungeons-denizens) have **true sight** can will be able to see and attack invisible player.
 This effect can currently only be applied by the  <a href="../../items/accessories/cape">Invisibility Cloak</a>.
 
 <div style="display: flex; width: 100%;">
     <figure style="flex: 1; margin: 0; text-align: center;">
     <img src="../../assets/mpic.png" alt="An invisible Player wearing armor." style="display: block; max-width: 300px;">
     <figcaption style="font-style: italic; color: #555; font-size: 0.9em; margin: 5px;">
-      An invisible Player wearing armor. <a href="../../entities/mob">phow</a>.
+      An invisible Player wearing armor.
     </figcaption>
   </figure>
   <figure style="flex: 1; margin: 0; text-align: center;">

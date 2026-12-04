@@ -134,31 +134,23 @@ They deal increased damage and jump higher, thus amplifying the fall damage.
 Whirlers are small tornadoes whizzing around in the aether. 
 They leave a trail of item in their path.
 Friendly Whirlies leave a trail of items in their path.
-<div style="text-align: center;" >
-    <details style="border: none; padding: 0;">
-    <summary style="
-      list-style: none; 
-      cursor: pointer; 
-      font-size: 18px; 
-      font-weight: bold; 
-      display: flex; 
-      align-items: center;
-      gap: 8px;
-    ">
-      <span class="arrow" style="
-        display: inline-block; 
-        transition: transform 0.3s;
-      ">▶</span> They can leave behind the following items:
+
+
+ <div style="text-align: center;">
+  <details class="loot">
+    <summary>
+      <span class="arrow">▶</span> They can leave behind the following items:
     </summary>
-<table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; text-align: center; font-size: 16px;">
-    <thead>
+    <table>
+      <thead>
         <tr>
-            <th>Item</th>
-            <th style="text-align: center;">Chance</th>
-            <th style="text-align: center;">Quantity</th>
+          <th>Item</th>
+          <th style="text-align: center;">Chance</th>
+          <th style="text-align: center;">Quantity</th>
         </tr>
-    </thead>
-    <tr>
+      </thead>
+      <tbody>
+        <tr>
         <td style="text-align: center;">Quicksoil</td>
         <td style="text-align: center;">19.26%</td>
         <td style="text-align: center;">1-8</td>
@@ -208,9 +200,10 @@ Friendly Whirlies leave a trail of items in their path.
         <td style="text-align: center;">0.91%</td>
         <td style="text-align: center;">1</td>
     </tr>
-    </details>
- </table>
- </div>
+      </tbody>
+    </table>
+  </details>
+</div>
  
 Despite being harmless player are advised not to get to close, as they can toss player around.
 Whirlies disappear in a puff of smoke after dropping a sufficient number of items.
@@ -234,6 +227,7 @@ When struck by lightning, they transform into Tempests.
   </figure>
 </div>
 
+
 ### Tempest
 Tempest are the evil twin of the Whirly.
 They require darkness to spawn and are hostile to the player.
@@ -246,7 +240,7 @@ Tempests are immune to fire and can climb blocks up to one block high.
 ## Dungeons Denizens
 Each dungeon houses it own suite of unique creatures. Passive and hostile mobs do not usually spawn there.
 Most of denizens do not follow conventional spawning mechanics. Instead most enemies spawned from players triggering a <a href="../../blocks/dungeon_blocks">trapped blocks</a>.
-All denizens of the dungeons are immune to poison.
+All denizens of the dungeons are immune to poison and can have [true site](../effects/effects.md#invisibility).
 
 <div style="display: flex; width: 100%;">
   <figure style="flex: 1; margin: 0; text-align: center;">
